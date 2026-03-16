@@ -1,17 +1,26 @@
 #include <iostream>
 using namespace std;
+void calculateAmount(float avgTemp);
+int main() {
 
-int main(){
+    float temp;
+    float totalTemp = 0;
+    for (int i = 0; i < 3; i++){
+        cout << "enter the temp:" << '\n';
+        cin >> temp;
+        totalTemp += temp;
+    }
 
-    int temp;
-    cout << "enter the temp";
+    float avgTemp = totalTemp/3;
+    calculateAmount(avgTemp);
 
-    cin >> temp;
+    return 0;
 
-    if (temp > 140) {
+}
+void calculateAmount(float avgTemp){
+    if(avgTemp>140){
         cout << "too much carbon";
-    } else {
-        cout << "too much nitrogen"
+    } else{
+        cout << "too much nitrogen";
     }
 }
-
