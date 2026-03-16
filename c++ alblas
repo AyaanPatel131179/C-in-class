@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int temp;
+    cout << "enter the temp";
+
+    cin >> temp;
+
+    if (temp > 140) {
+        cout << "too much carbon";
+    } else {
+        cout << "too much nitrogen"
+    }
+}
+
